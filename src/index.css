@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    @apply h-full w-full overflow-hidden m-0 p-0 bg-os-bg text-os-text font-sans antialiased;
+  }
+
+  #root {
+    @apply h-full w-full overflow-hidden;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-os-border rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-os-accent;
+}
